@@ -144,3 +144,15 @@ p{margin:0 0 1em}
 .auth .btn--gold{color:#080808}
 .auth .btn--line{color:var(--gold)}
 .auth .btn--line:hover{color:#080808}
+
+.avatar{width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);background:var(--bg);flex:none}
+.avatar--fallback{display:grid;place-items:center;font:700 1.6rem var(--font);color:var(--gold)}
+.who{display:flex;gap:16px;align-items:center}
+.who p{margin:0}
+.who__name{font-weight:700;font-size:1.1rem}
+.badge{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:3px 10px;margin:4px 0}
+.choice{display:grid;gap:12px}
+.auth .choice__item{display:grid;gap:4px;padding:18px;border:1px solid var(--line);border-radius:var(--r);text-decoration:none;color:var(--text);background:var(--bg);transition:border-color .2s,transform .2s}
+.auth .choice__item:hover{border-color:var(--gold);transform:translateY(-2px)}
+.choice__item strong{color:var(--gold);font-size:1.05rem}
+.choice__item span{color:var(--muted);font-size:.88rem}

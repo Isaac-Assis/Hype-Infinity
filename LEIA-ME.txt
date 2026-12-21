@@ -1,0 +1,12 @@
+Hype Infinity - página pública (HTML, CSS e JavaScript)
+
+index.html      estrutura e textos da página
+css/style.css   todo o visual
+js/main.js      WhatsApp (número e mensagens no topo do arquivo), menu mobile, cabeçalho e ano
+assets/         logo e favicon
+
+Para ver: abra o index.html no navegador (ou use o Live Server do VS Code).
+Para publicar: envie a pasta inteira (mantendo as subpastas) para a Vercel, o GitHub Pages ou outra hospedagem.
+
+Atenção: o botão "Entrar" (cabeçalho e rodapé) aponta para /entrar, a tela de login do projeto Next.js.
+Se esta página for publicada sozinha, troque esse link pelo endereço completo do login ou remova o botão.
