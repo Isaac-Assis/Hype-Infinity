@@ -115,12 +115,16 @@
           <input type="text" name="fullName" placeholder="Seu nome" required>
         </label>
         <label>
+          Telefone / WhatsApp
+          <input type="tel" name="phone" placeholder="(75) 99999-9999" required>
+        </label>
+        <label>
           E-mail
           <input type="email" name="email" placeholder="seu@email.com" required>
         </label>
         <label>
-          Senha
-          <input type="password" name="password" placeholder="Crie uma senha" minlength="6" required>
+          Senha (mínimo 10 caracteres)
+          <input type="password" name="password" placeholder="Crie uma senha" minlength="10" required>
         </label>
         <button type="submit" class="btn btn--gold">Criar conta</button>
       </form>
@@ -177,6 +181,7 @@
       e.preventDefault();
       setMsg('Criando conta...');
       const fullName = formRegister.fullName.value.trim();
+      const phone = formRegister.phone.value.trim();
       const email = formRegister.email.value.trim();
       const password = formRegister.password.value;
 
@@ -184,7 +189,7 @@
         const res = await fetch('/api/register', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ fullName, email, password })
+          body: JSON.stringify({ fullName, phone, email, password })
         });
         const data = await res.json();
         if (!res.ok) return setMsg(data.error || 'Erro ao criar conta.', 'err');
